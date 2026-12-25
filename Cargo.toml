@@ -1,0 +1,14 @@
+
+[package]
+name = "flow-cups"
+version = "1.0.0"
+edition = "2021"
+authors = ["Sleep"]
+description = "FLOW-CUPS - Assistant for Stumble Cups"
+license = "MIT"
+
+[lib]
+name = "flow_cups"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
